@@ -1,102 +1,447 @@
 *{
-    padding: 0px;
-    margin: 0px;
-    box-sizing: border-box;
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-size: 20px; 
 }
 
+.body-cls{
+width: 100%;
 
-.container{
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-     background: #dfe8ff;
-     margin-top: 60px;
+  background: url(https://tentcomm.com/wp-content/uploads/2026/04/421294067_6fc90801-2b4c-48d6-80ee-4d871573a10c-scaled.jpg);
+background-size: cover;
 }
-.card{
-    width: 350px;
-    background: white;
-    border-radius: 20px;
-    overflow: hidden;
+
+.header-hero{
+    width: 80%;
+    margin: 0 auto;
+  display: flex;
+justify-content: space-between;
+  align-items: center;
+gap : 200px;
+  
+img{
+width: 200px;
+height: 120px;
 }
-.top-image{
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
+
+ul{
+  display: flex;
+  list-style: none;
+  margin-right: 40px;
+  gap: 20px;}
+  font-family: 'Poppins', sans-serif;
+
+    ul li {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        line-height: 21px;
+        color: rgb(18, 44, 137);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        text-decoration: none;
+
+    }
+
 }
-.content{
-    padding: 30px;
-    text-align: center;
+.header-hero{
+   display: flex;
+  justify-content: center;
+align-items: center;
+margin-top: 100px;
+margin:auto;
+
+h1{
+    font-size: 50px;
+    line-height: 100px;
+    color :#122C80;
+ text-align: center;
+  }
+p{
+   /* font-size: 20px; */
+    line-height: 50px;
+    color :#122C80;
+     text-align: center;
 }
-.content h2{
-    margin-bottom: 15px;
 }
-.content p{
-    color: gray;
-    line-height: 24px;
-    margin-bottom: 25px;
-}
-.plan-box{
-    background: #f5f7ff;
-    border-radius: 10px;
-    padding: 15px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 25px;
-}
-.left{
-    display: flex;
-    align-items: center;
-}
-.icon{
-    width: 50px;
-    height: 50px;
-    background: #e4e8ff;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    margin-right: 15px;
-}
-.text h4{
-    margin-bottom: 5px;
-}
-.text span{
-    color: gray;
-}
-.plan-box a{
-    color: blue;
-    font-weight: bold;
-}
-button{
-    width: 100%;
-    padding: 15px;
-    background: blue;
+.hero-button{
+
+
+  
+
+  button{
+     width: 250px;
+  height: 60px;
+    margin: auto;
+    margin-top: 50px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+align-items: center;
+ border : none;
+  border-radius: 10px;
+  background-color: #122C80;
+
+  
     color: white;
-    border: none;
-    border-radius: 10px;
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 20px;
+    align-items: center;
+    font-size: 25px;
     cursor: pointer;
+   
+  }
+  button:hover{
+  background-color: white;
+   border: none;
+   color: #122C80;
+  border : 2px solid #122C80;
+  transition: 0.5s;
+  button{
+    color: #122C80;
+    transition: 0.5s;
+  }
 }
-button:hover{
-    background: darkblue;
+
 }
-h5{
+
+
+.header-bs{
+  width:80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin-top: 10px;
+  padding-top:8px;
+  font-family: sans-serif;
+  gap: 25px;
+ 
+
+  h1 {
+    font-size: 50px;
+    color: #122C89;
+    font-family: sans-serif;
+    padding-top: 80px;
+
+  }
+
+  p {
+    font-size: 20px;
+    color: rgb(70, 71, 71);
+    font-family: sans-serif;
+    padding-top: 20px;
+
+
+  }
+
+  a {
+    background-color: rgb(18, 18, 90);
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px;
+
+
+
+  }
+  .box-2{
+    img{
+          width: 400px;
+    height: 500px;
+border-radius: 10px;
+margin-top: 53px;
+
+      
+    }
+  }
+}
+.middle-frst{
+  width: 80%;
+  height: 500px;
+  margin: 0 auto;
+  color: #122C80;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  h1{
+  
+    font-size: 50px;
     text-align: center;
-    color: gray;
+    line-height: 35px;
+    font-family: sans-serif;
+  }
+  p{
+
+   font-size: 20px;
+    
+    line-height: 15px;
+    font-family: sans-serif;
+  } 
+
+}
+.middle-scnd{
+width: 95%;
+margin: 0 auto;
+  display: flex;
+justify-content: space-between;
+
+
+  .middle-box1{
+width: 260px;
+height: 200px;
+border-radius: 15px;
+
+
+background-color: #62ece3;
+h1{
+  font-size: 30px;
+  padding-top: 60px; 
+  padding-left: 20px;
+}
+  }
+  .middle-box2{
+width: 260px;
+height: 200px;
+border-radius: 15px;
+background-color: #adc2cd;
+h1{
+  font-size: 30px;
+  padding-top: 60px; 
+  padding-left: 20px;
+}
+
+}
+    .middle-box3{
+width: 300px;
+height: 220px;
+border-radius: 15px;
+background-color: #62ece3;
+h1{
+  font-size: 30px;
+  padding-top: 40px; 
+  padding-left: 30px;
+    line-height: 25px;
+} 
+
+}
+    .middle-box4{
+width: 260px;
+height: 200px;
+border-radius: 15px;
+background-color: #adb5cd;
+h1{
+  font-size: 30px;
+  padding-top: 60px; 
+  padding-left: 20px;
+} 
+}
+}
+
+.book-call{
+  margin-top: 70px;
+
+.a-book{
+  width: 80%;
+  height: 200px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+line-height: 25px;
+  background-color: #122C80;
+
+  h1{
+  font-size: 50px;
+  padding-top: 30px; 
+  padding-left: 30px;
+  padding-bottom: 20px;
+    color: white;
+}
+
+p{
+  font-size: 25px;
+  padding-top: 20px; 
+  padding-left: 30px;
+  line-height: 20px;
+    color: white;
+}
+  button{
+     width: 250px;
+  height: 60px;
+    margin: auto;
+    margin-top: 50px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+align-items: center;
+ border : none;
+  border-radius: 10px;
+  background-color: white;
+    color: #122C80;
+    align-items: center;
+    font-size: 25px;
     cursor: pointer;
+  }
+
+  button:hover{
+  background-color: #122C80;
+   border: none;
+   color: white;
+  border : 2px solid white;
+  transition: 0.5s;
+  button{
+    color: white;
+    transition: 0.5s;
+
 }
-h5:hover{
-    color: black;
 }
-.card{
-    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
 }
-.plan-box a:hover{
-    color: darkblue;
+}
+
+.led-team{
+  width: 80%;
+  margin: 0 auto;
+
+  .led{
+    margin-top: 50px;
+h1{
+  font-size: 50px;
+  text-align: center;
+  color:#122C80;
+
+}
+
+  }
+}
+
+.led-team1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  gap : 10px;
+
+  .led-box1{
+width: 260px;
+height: 300px;
+padding-top: 300px;
+border-radius: 15px;
+text-align: center;
+background:url(https://tentcomm.com/wp-content/uploads/2024/12/SAJON-HEADSHOT-DP-300x300.png)
+
+  }
+  .led-box2{
+width: 260px;
+height: 300px;
+padding-top: 300px;
+border-radius: 15px;
+text-align: center;
+background:url(https://tentcomm.com/wp-content/uploads/2024/10/Nahid1-300x300.jpg)
+
+  }
+
+  .led-box3{
+width: 260px;
+height: 300px;
+padding-top: 300px;
+border-radius: 15px;
+text-align: center;
+background:url(https://tentcomm.com/wp-content/uploads/2024/10/Asif1-300x300.jpg)
+ 
+}
+  .led-box4{
+width: 260px;
+height: 300px;
+padding-top: 300px;
+border-radius: 15px;
+text-align: center;
+background:url(https://tentcomm.com/wp-content/uploads/2025/11/Durlov-1-300x300.jpg)
+  }
+}
+
+.led-button{
+  width: 70%;
+  margin: 0 auto;
+  
+   button{
+     width: 250px;
+  height: 60px;
+    margin: auto;
+    margin-top: 100px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+align-items: center;
+ border : 2px solid #122C80; 
+  border-radius: 10px;
+  background-color: white;
+    color: #122C80;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  button:hover{
+  background-color: #122C80;
+   border: none;
+   color: white;
+  border : 2px solid white;
+  transition: 0.5s;
+  button{
+    color: white;
+    transition: 0.5s;
+}
+}
+}
+.digital-marketing{
+width: 90%;
+display: flex;
+justify-content: space-between;
+margin: 0 auto;
+margin-top: 50px;
+p{
+  font size: 15px;
+}
+h1{
+
+  font-size: 40px;
+}
+
+
+   button{
+     width: 250px;
+  height: 60px;
+    margin: auto;
+    margin-top: 100px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+align-items: center;
+  border-radius: 10px;
+  background-color: #122C80; 
+    color:white;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  button:hover{
+  background-color: white
+   border: none;
+   color: white;
+  border : 2px solid #122C80; ;
+  transition: 0.5s;
+  button{
+    color: #122C80;
+    transition: 0.5s;
+}
+  
+
+
+}
+.digital-marketing-img{
+img{
+  width: 600px;
+height: 400px;
+border-radius: 15px;
+}
 }
